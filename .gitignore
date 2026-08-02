@@ -1,0 +1,41 @@
+# Android Studio and IntelliJ
+.idea/
+*.iml
+
+# Gradle and Android build output
+.gradle/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Machine-specific configuration
+local.properties
+
+# Signing material and packaged binaries
+*.jks
+*.keystore
+*.apk
+*.aab
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.doc_deps/
+
+# Locally collected sensor recordings
+data/*.csv
+
+# Local reports and generated render artifacts
+dbms_render/
+.chrome-print-profile/
+.edge-print-profile/
+build_dbms_revision.py
+DBMS_Interview_Quick_Revision.docx

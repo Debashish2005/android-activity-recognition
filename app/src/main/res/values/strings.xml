@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Accelerometer Activity App</string>
+    <string name="title_activity_monitor">Activity Classifier</string>
+    <string name="status_waiting">Ready to collect live accelerometer data.</string>
+    <string name="current_activity">Predicted activity</string>
+    <string name="prediction_placeholder">Waiting…</string>
+    <string name="confidence_placeholder">Confidence: --</string>
+    <string name="live_sensor_title">Live filtered axes</string>
+    <string name="axis_placeholder">fx: --\nfy: --\nfz: --</string>
+    <string name="start_monitoring">Start Monitoring</string>
+    <string name="stop_monitoring">Stop Monitoring</string>
+    <string name="status_running">Monitoring in progress. Move with the phone naturally.</string>
+    <string name="status_stopped">Monitoring stopped.</string>
+    <string name="status_buffering">Collecting enough samples for the first prediction…</string>
+    <string name="status_no_sensor">Accelerometer sensor not available on this device.</string>
+</resources>
